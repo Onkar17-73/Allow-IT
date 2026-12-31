@@ -1,0 +1,15 @@
+# Allow It
+
+A diary-style expense tracker with a daily allowance that adjusts as you spend.
+
+## [Download the Android app](https://github.com/Onkar17-73/Allow-IT/releases/latest/download/allow-it.apk)
+
+Open the downloaded APK and allow installation when Android asks. Needs a 64-bit ARM phone.
+
+## Features
+
+- Daily allowance recalculated from your salary, bills and spends
+- Diary, Spends, Balance, Bills and Borrowed books
+- Your own spending categories
+- A reminder at 10 pm
+- Data stays on your phone. There is no backup yet, so uninstalling erases your diary.
